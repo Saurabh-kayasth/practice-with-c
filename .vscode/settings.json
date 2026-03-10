@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.h": "c"
+    },
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "always"
+    }, 
+}
